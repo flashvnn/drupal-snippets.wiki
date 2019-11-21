@@ -1,7 +1,7 @@
 ##### Table of Contents  
 [Drupal disable viewsroll top](#drupal_disable_viewsroll_top)
-[Drupal sort array by weight](#drupal_sort_array_by_weight)
 <a name="drupal_disable_viewsroll_top"/>
+[Drupal sort array by weight](#drupal_sort_array_by_weight)
 <a name="drupal_sort_array_by_weight"/>
 
 ## Drupal disable viewsroll top 

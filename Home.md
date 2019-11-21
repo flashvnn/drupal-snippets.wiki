@@ -1,9 +1,6 @@
 ##### Table of Contents  
-[Headers](#headers)  
-[Emphasis](#emphasis)  
-...snip...    
+[Drupal disable viewsroll top ](## Drupal disable viewsroll top)   
 <a name="headers"/>
-## Headers
 
 ## Drupal disable viewsroll top 
 

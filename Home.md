@@ -1,6 +1,6 @@
 ##### Table of Contents  
-[Drupal disable viewsroll top ](## Drupal disable viewsroll top)   
-<a name="headers"/>
+[Drupal disable viewsroll top](#drupal_disable_viewsroll_top)   
+<a name="drupal_disable_viewsroll_top"/>
 
 ## Drupal disable viewsroll top 
 
